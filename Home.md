@@ -52,3 +52,26 @@ Welcome to the lumen-study wiki!
 			"user_avatar": null
 		}
 	]
+
+##　Create a comment
+
+    POST /ab/{ab_id}/comments
+
+### Parameters
+
+|Name|Type|Description|
+|----|:----|:----|
+| content | string | **Required.** The comment text. |
+
+### Response
+
+	{
+		"uid": 32,
+		"assignment_book_id": "1",
+		"content": "aa",
+		"updated_at": "2015-05-15 14:47:02",
+		"created_at": "2015-05-15 14:47:02",
+		"id": 17,
+		"user_name": "safari",
+		"user_avatar": "/statics/images/avatar/default.jpg"
+	}
