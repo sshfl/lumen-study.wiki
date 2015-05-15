@@ -16,3 +16,39 @@ Welcome to the lumen-study wiki!
 		"created_at": "2015-05-14 17:50:52",
 		"id": 18
 	}
+
+## comments
+
+    GET /op_infos/{op_info_id}/comments
+
+## return data
+
+	[
+		{
+			"id": 18,
+			"uid": 21,
+			"content": "179",
+			"op_info_id": 3,
+			"created_at": "2015-05-14 17:50:52",
+			"user_name": "tmp-user",
+			"user_avatar": null
+		},
+		{
+			"id": 17,
+			"uid": 21,
+			"content": "179",
+			"op_info_id": 3,
+			"created_at": "2015-05-14 17:47:59",
+			"user_name": "tmp-user",
+			"user_avatar": null
+		},
+		{
+			"id": 16,
+			"uid": 21,
+			"content": "777你好吗",
+			"op_info_id": 3,
+			"created_at": "2015-05-14 17:47:10",
+			"user_name": "tmp-user",
+			"user_avatar": null
+		}
+	]
