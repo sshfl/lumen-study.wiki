@@ -2,11 +2,17 @@ Welcome to the lumen-study wiki!
 
 # interfaces
 
-## comment
+## Comment
 
     POST /op_infos/{op_info_id}/comments
 
-## return data
+## Parameters
+
+|Name|Type|Description|
+|----|:----|:----|
+| content | string | **Required.** The comment text. |
+
+## Response
 
 	{
 		"uid": 21,
@@ -17,11 +23,11 @@ Welcome to the lumen-study wiki!
 		"id": 18
 	}
 
-## comments
+## Comments
 
     GET /op_infos/{op_info_id}/comments
 
-## return data
+## Response
 
 	[
 		{
